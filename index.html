@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#fff3f8">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>תורנות טורבו · My Sm@ll Webpage</title>
+<title>חתול טורבו · My Sm@ll Webpage</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);overscroll-behavior:none}
@@ -164,10 +164,10 @@ html[data-theme=dark] .sb-menu{background:rgba(36,10,25,.62);background:color-mi
 
 html,body{background:var(--bg)!important;min-height:100%}
 #app{background:var(--bg)}
-</style><meta name="description" content="תורנות טורבו — משחק ארקייד רטרו: חתול ג'ינג'י טס במנהרת ניאון, שלבים אינסופיים ושלב בונוס במעגל מלא כל שלושה שלבים.">
+</style><meta name="description" content="חתול טורבו — משחק ארקייד רטרו: חתול ג'ינג'י טס במנהרת ניאון, שלבים אינסופיים ושלב בונוס במעגל מלא כל שלושה שלבים.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="My Sm@ll Webpage">
-<meta property="og:title" content="תורנות טורבו">
+<meta property="og:title" content="חתול טורבו">
 <meta property="og:description" content="משחק ארקייד רטרו: חתול ג'ינג'י במנהרת ניאון, שלבים אינסופיים ושלב בונוס כפול ניקוד כל שלושה שלבים.">
 <meta property="og:image" content="og-image.jpg">
 <meta property="og:image:secure_url" content="og-image.jpg">
@@ -352,26 +352,26 @@ var DIFF={
 
 /* ============ i18n ============ */
 var I18N={
-he:{kicker:'לילה לבן · 03:00',title1:'תורנות',title2:'טורבו',sub:'מֵרוּץ בְּתוֹךְ מִנְהֶרֶת הַנְּיָרוֹת',
- start:'התחל לרוץ',how:'איך משחקים',settings:'הגדרות',best:'שיא אישי',hint:'גרור או חצים · SPACE להאצה',
+he:{kicker:'ארקייד · מנהרת ניאון',title1:'חתול',title2:'טורבו',sub:'מֵרוּץ בְּתוֹךְ מִנְהֶרֶת נֵיאוֹן',
+ start:'התחל לרוץ',how:'איך משחקים',settings:'הגדרות',best:'שיא אישי',hint:'גרור אצבע · SPACE להאצה',
  diff:'קושי',d1:'נינוח',d2:'ארקייד',d3:'אכזרי',lang:'שפה',sound:'צליל ומוזיקה',motion:'הפחתת תנועה',contrast:'ניגודיות גבוהה',
  back:'חזרה',howTitle:'איך משחקים',
- s1:'גרור אצבע, או השתמש בחצים, כדי לנווט בין הנתיבים.',
- s2:'אסוף אסימונים — NPS, AFIT, TOEFL ועוד — כדי לבנות קומבו.',
- s3:'הימנע מטפסים וניירת. שלוש פגיעות ונגמר התורנות.',
+ s1:'גרור אצבע כדי לנווט בין הנתיבים.',
+ s2:'אסוף אסימונים מוארים כדי לבנות קומבו.',
+ s3:'הימנע ממכשולים. שלוש פגיעות ונגמר הסיבוב.',
  s4:'SPACE או כפתור BOOST להאצה. P עוצר את המשחק.',
- resume:'המשך',quit:'תפריט',paused:'הפסקה',over:'נגמר התורנות',
+ resume:'המשך',quit:'תפריט',paused:'הפסקה',over:'נגמר המשחק',
  score:'ניקוד',tokens:'אסימונים',comboLbl:'קומבו שיא',meters:'מטרים',again:'עוד סיבוב',menu:'תפריט',
  bestLine:'שיא אישי: ',newBest:'שיא חדש!',shield:'מָגֵן'},
-en:{kicker:'NIGHT SHIFT · 03:00',title1:'Turbo',title2:'Toranut',sub:'RUN THE PAPER TUNNEL',
- start:'Start running',how:'How to play',settings:'Settings',best:'Personal best',hint:'drag / arrows · SPACE to boost',
+en:{kicker:'NEON ARCADE',title1:'Turbo',title2:'Cat',sub:'RUN THE NEON TUNNEL',
+ start:'Start running',how:'How to play',settings:'Settings',best:'Personal best',hint:'drag · SPACE to boost',
  diff:'Difficulty',d1:'Chill',d2:'Arcade',d3:'Brutal',lang:'Language',sound:'Sound & music',motion:'Reduce motion',contrast:'High contrast',
  back:'Back',howTitle:'How to play',
- s1:'Drag, or use the arrow keys, to move between lanes.',
- s2:'Collect tokens — NPS, AFIT, TOEFL and friends — to build a combo.',
- s3:'Avoid the forms. Three hits and the shift is over.',
+ s1:'Drag to move between lanes.',
+ s2:'Collect glowing tokens to build a combo.',
+ s3:'Avoid the obstacles. Three hits and the run is over.',
  s4:'SPACE or the BOOST pad to accelerate. P pauses.',
- resume:'Resume',quit:'Menu',paused:'Paused',over:'Shift over',
+ resume:'Resume',quit:'Menu',paused:'Paused',over:'Game over',
  score:'SCORE',tokens:'TOKENS',comboLbl:'BEST COMBO',meters:'METERS',again:'Again',menu:'Menu',
  bestLine:'Personal best: ',newBest:'NEW RECORD!',shield:'SHIELD'}
 };
@@ -1523,12 +1523,21 @@ boot();
   var DICT={he:{home:'דף הבית',about:'אודות המשחק',ideas:'רעיונות מפוקפקים',distraction:'הסחת דעת שימושית',share:'שיתוף',menu:'תפריט',copied:'הקישור הועתק'},en:{home:'Home',about:'About the game',ideas:'Questionable ideas',distraction:'Useful distraction',share:'Share',menu:'Menu',copied:'Link copied'}};
   function lang(){return r.lang==='en'?'en':'he';}
   function labels(){var d=DICT[lang()];document.querySelectorAll('[data-bar]').forEach(function(n){var k=n.getAttribute('data-bar');if(d[k])n.textContent=d[k];});var mb=document.getElementById('mb');if(mb)mb.setAttribute('aria-label',d.menu);}
+  var firstT=true,theX=0,theY=0;
+  document.addEventListener('click',function(e){if(e&&e.clientX){theX=e.clientX;theY=e.clientY;}},true);
   function setT(t){
-    r.dataset.theme=t;L.setItem('yaakov3h-theme',t);
-    var lg=document.getElementById('logo');
-    if(lg&&lg.dataset.day){lg.src=(t==='dark'&&lg.dataset.night)?lg.dataset.night:lg.dataset.day;}
-    document.querySelectorAll('[data-bt]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-bt')===(t==='dark'?'dark':'light'));});
-    var mc=document.querySelector('meta[name=theme-color]');if(mc)mc.setAttribute('content',t==='dark'?'#160410':'#fff3f8');
+    var apply=function(){
+      r.dataset.theme=t;L.setItem('yaakov3h-theme',t);
+      var lg=document.getElementById('logo');
+      if(lg&&lg.dataset.day){lg.src=(t==='dark'&&lg.dataset.night)?lg.dataset.night:lg.dataset.day;}
+      document.querySelectorAll('[data-bt]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-bt')===(t==='dark'?'dark':'light'));});
+      var mc=document.querySelector('meta[name=theme-color]');if(mc)mc.setAttribute('content',t==='dark'?'#160410':'#fff3f8');
+    };
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(firstT||reduce||!document.startViewTransition){firstT=false;apply();return;}
+    r.style.setProperty('--tx',(theX||window.innerWidth-60)+'px');
+    r.style.setProperty('--ty',(theY||24)+'px');
+    document.startViewTransition(apply);
   }
   function setL(l){
     r.lang=l;r.dir=l==='he'?'rtl':'ltr';L.setItem('yaakov3h-lang',l);
